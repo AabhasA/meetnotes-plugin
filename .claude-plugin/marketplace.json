@@ -10,7 +10,7 @@
     {
       "name": "meetnotes",
       "description": "Your MeetNotes meetings inside Claude: search them, read speaker-labelled transcripts, pull the open action items, export minutes as PDF or Word, and send the MeetNotes Notetaker into a Zoom, Google Meet or Teams call.",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": {
         "name": "Samsonice",
         "email": "support@getmeetnotes.com"

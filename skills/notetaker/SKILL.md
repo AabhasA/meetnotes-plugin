@@ -1,5 +1,5 @@
 ---
-description: Send the MeetNotes Notetaker into a Zoom, Google Meet or Microsoft Teams call so the call is transcribed and minuted, or transcribe an audio file the user has. Use when the user pastes a meeting link and wants it recorded, asks to have a call covered, or has a recording to turn into minutes.
+description: Send the MeetNotes Notetaker into a Zoom, Google Meet or Microsoft Teams call so the call is transcribed and minuted, or get an audio file the user has into MeetNotes. Use when the user pastes a meeting link and wants it recorded, asks to have a call covered, or has a recording to turn into minutes.
 ---
 
 # Get a call or a recording into MeetNotes
@@ -23,12 +23,13 @@ A booking can be cancelled, and the bot asked to leave, from the MeetNotes app.
 
 ## A recording the user already has
 
-`meetnotes_import_audio` takes an audio file — one attached to the conversation, or at a
-URL the server is willing to fetch. It comes back as a job; `meetnotes_get_job` reports
-progress, and the finished meeting has the transcript and the minutes like any other.
+Claude cannot pass an attached audio file on to MeetNotes, so do not try to import one from
+the chat. Send the user to <https://getmeetnotes.com/app/upload> (sign in with the same
+email), or to the MeetNotes app. Once it is uploaded, `meetnotes_list_recordings` shows the
+meeting, and the transcript and minutes read like any other.
 
-Long files take a while. Report the job as running rather than waiting in a loop, and check
-back when the user asks.
+Long files take a while. Say it is still processing rather than checking in a loop, and look
+again when the user asks.
 
 ## Say this once, not every time
 

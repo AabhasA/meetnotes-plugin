@@ -11,12 +11,7 @@ and action items with owners.
 
 ## Install
 
-```
-/plugin marketplace add anthropics/claude-plugins-community
-/plugin install meetnotes@claude-community
-```
-
-Or install it straight from this repository, which is also a one-plugin marketplace:
+Install it from this repository, which is also a one-plugin marketplace:
 
 ```
 /plugin marketplace add AabhasA/meetnotes-plugin
@@ -54,7 +49,7 @@ No MeetNotes account yet? The app is free to start with 50 minutes included —
 | `/meetnotes:action-items` | Every commitment across the last two weeks, grouped by owner |
 | `/meetnotes:find-meetings` | Search the archive and quote what was actually said |
 | `/meetnotes:export-minutes` | Minutes as PDF, Word, Markdown or JSON, to send on |
-| `/meetnotes:notetaker` | Send the Notetaker into a call, or import a recording |
+| `/meetnotes:notetaker` | Send the Notetaker into a call, or get a recording into MeetNotes |
 | `/meetnotes:setup` | Connect the account, or fix a connection that is failing |
 
 Claude also reaches for these on its own when a request is about your meetings.
@@ -62,7 +57,8 @@ Claude also reaches for these on its own when a request is about your meetings.
 ### Tools on the MCP server
 
 `meetnotes_get_capabilities` · `meetnotes_list_recordings` · `search` · `fetch` ·
-`meetnotes_get_transcript` · `meetnotes_list_actions` · `meetnotes_export_meeting` ·
+`meetnotes_get_transcript` · `meetnotes_list_actions` · `meetnotes_daily_brief` ·
+`meetnotes_export_meeting` ·
 `meetnotes_import_audio` · `meetnotes_invite_notetaker` · `meetnotes_about` ·
 `meetnotes_get_job`
 

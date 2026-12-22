@@ -42,7 +42,7 @@ Nothing to install, no key to paste.
 3. Approve the scopes: `meetings:read`, `actions:read`, `exports:create`,
    `transcripts:create`.
 
-No MeetNotes account yet? The app is free to start with 100 minutes included —
+No MeetNotes account yet? The app is free to start with 50 minutes included —
 [iOS](https://getmeetnotes.com/), [Android](https://getmeetnotes.com/),
 [Mac and Windows](https://getmeetnotes.com/download/).
 
